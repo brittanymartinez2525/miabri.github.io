@@ -1,0 +1,60 @@
+<html>
+<head>
+   <head>
+    <meta charset="UTF-8">
+    <title>FORMULARIO</title>
+</head>
+<body style="background-color:#e9ecef; font-family: 'Poppins', sans-serif; color:#495057; display:flex; justify-content:center; align-items:center; min-height:100vh; margin:0; padding:20px;">
+
+    <div style="background-color: #ffffff; width: 95%; max-width: 600px; padding: 40px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); font-family: 'Poppins', sans-serif;">
+        
+        <div style="text-align: center; margin-bottom: 30px;border:">
+            <img src="form.gif" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);" alt="Imagen del Formulario">
+        </div>
+        
+        <form method="post" style="margin-top: 20px;">
+            <div style="margin-bottom: 20px;">
+                <label for="fecha" style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 1rem; color: #a569bd;">FECHA DE PRODUCCION:</label>
+                <input type="date" id="fecha" name="Fecha" style="width: 100%; padding: 12px; border: 1px solid #a569bd; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s;" onfocus="this.style.borderColor='#a569bd'; this.style.boxShadow='0 0 0 0.2rem rgba(165,105,189,.25)';">
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label for="cantidad" style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 1rem; color: #a569bd;">CANTIDAD DE LADRILLOS:</label>
+                <input type="number" id="cantidad" name="cantidad" style="width: 100%; padding: 12px; border: 1px solid #a569bd; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s;" onfocus="this.style.borderColor='#a569bd'; this.style.boxShadow='0 0 0 0.2rem rgba(165,105,189,.25)';">
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label for="plastico" style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 1rem; color: #a569bd;">TIPOS DE PLASTICO:</label>
+                <input type="text" id="plastico" name="plastico" style="width: 100%; padding: 12px; border: 1px solid #a569bd; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s;" onfocus="this.style.borderColor='#a569bd'; this.style.boxShadow='0 0 0 0.2rem rgba(165,105,189,.25)';">
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label for="peso" style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 1rem; color: #a569bd;">PESO DEL PLASTICO:</label>
+                <input type="number" id="peso" name="peso" step="any" style="width: 100%; padding: 12px; border: 1px solid #a569bd; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s;" onfocus="this.style.borderColor='#a569bd'; this.style.boxShadow='0 0 0 0.2rem rgba(165,105,189,.25)';">
+                <span style="display: block; margin-top: 5px; color: #777; font-size: 0.9em;">KG</span>
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label for="color" style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 1rem; color: #a569bd;">COLOR DE LADRILLO:</label>
+                <input type="text" id="color" name="Color" style="width: 100%; padding: 12px; border: 1px solid #a569bd; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s;" onfocus="this.style.borderColor='#a569bd'; this.style.boxShadow='0 0 0 0.2rem rgba(165,105,189,.25)';">
+            </div>
+            <div style="margin-bottom: 20px;">
+                <label for="responsable" style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 1rem; color: #a569bd;">RESPONSABLE:</label>
+                <input type="text" id="responsable" name="nombre" style="width: 100%; padding: 12px; border: 1px solid #a569bd; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s;" onfocus="this.style.borderColor='#a569bd'; this.style.boxShadow='0 0 0 0.2rem rgba(165,105,189,.25)';">
+            </div>
+            <div style="margin-bottom: 30px;">
+                <label for="costo" style="display: block; font-weight: 600; margin-bottom: 8px; font-size: 1rem; color: #a569bd;">COSTO APROXIMADO:</label>
+                <input type="number" id="costo" name="costo" style="width: 100%; padding: 12px; border: 1px solid #a569bd; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; font-size: 1rem; transition: border-color 0.2s, box-shadow 0.2s;" onfocus="this.style.borderColor='#a569bd'; this.style.boxShadow='0 0 0 0.2rem rgba(165,105,189,.25)';">
+                <span style="display: block; margin-top: 5px; color: #777; font-size: 0.9em;">$</span>
+            </div>       
+			<div style="text-align: center;">
+                <input type="submit" value="Enviar" style="background-color: #a569bd; color: white; padding: 14px 28px; border: none; border-radius: 8px; cursor: pointer; font-size: 18px; font-weight: bold; font-family: 'Poppins', sans-serif;">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+     
+	 
+	 
+	 
+	 
+	
+	
+
